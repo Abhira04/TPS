@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>The Pizza Slice — Handcrafted Pizzas | Bhopal</title>
+  <meta name="description"
+    content="Order handcrafted pizzas from The Pizza Slice at 10 Number Stop, Bhopal. Pre-order for Takeout via WhatsApp. Unlimited pizza deals starting ₹299!">
+  <meta name="theme-color" content="#2D5A27">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       STICKY HEADER
+       ═══════════════════════════════════════════════ -->
+  <header class="sticky-header" id="sticky-header">
+    <div class="header-main">
+      <a href="index.html" class="header-logo">
+        <img src="assets/logo.png" alt="The Pizza Slice logo" width="40" height="40"
+          onerror="this.style.display='none'">
+        <div class="header-logo-text">
+          The Pizza Slice
+          <span>Bhopal</span>
+        </div>
+      </a>
+      <div class="header-actions">
+        <a href="#menu" class="header-btn primary" id="header-preorder">🍕Order Takeout </a>
+        <a href="#venue-status" class="header-btn secondary" id="header-waitlist">📋 Waitlist</a>
+      </div>
+    </div>
+    <div class="live-banner" id="live-banner">
+      <span class="live-dot" id="live-dot"></span>
+      <span id="live-text">Live from The Pizza Slice, Arera Colony</span>
+      <span class="updated" id="live-updated"></span>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════
+       HERO SECTION
+       ═══════════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <img class="hero-bg" src="assets/hero-bg.png" alt="Freshly baked pizza with melting cheese" loading="eager">
+    <div class="hero-overlay">
+      <h1 class="hero-tagline">Handcrafted with Love</h1>
+      <p class="hero-sub">Fresh from our stone oven to your plate — since day one.</p>
+      <div class="hero-ctas">
+        <a href="#menu" class="hero-cta primary" id="cta-preorder">🍕Pre-Order<small> (Walk In or Takeout)</small></a>
+        <a href="#venue-status" class="hero-cta secondary" id="cta-waitlist">📋Join Waitlist</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       VENUE LIVE STATUS SECTION
+       ═══════════════════════════════════════════════ -->
+  <section class="venue-status-section" id="venue-status">
+    <div class="section-divider"><span>Live at the Venue</span></div>
+
+    <!-- Outlet Status Banner -->
+    <div class="outlet-banner open" id="outlet-banner">
+      <span class="outlet-dot" id="outlet-dot"></span>
+      <span class="outlet-label" id="outlet-label">Open</span>
+      <span class="outlet-subtext" id="outlet-subtext">Walk-ins welcome!</span>
+    </div>
+
+    <div class="venue-status-grid">
+      <!-- Wait Time Card -->
+      <div class="venue-card wait-card">
+        <div class="wait-icon-wrap">
+          <span class="icon-text">⏱️</span>
+        </div>
+        <div class="wait-info">
+          <div class="wait-label">Current Wait Time</div>
+          <div class="wait-time" id="venue-wait-time">~12 min <span>estimated</span></div>
+          <div class="wait-badge low" id="venue-wait-badge">🟢 Short Wait</div>
+        </div>
+      </div>
+
+      <!-- Crowd Level Card -->
+      <div class="venue-card crowd-card">
+        <div class="crowd-header">
+          <span class="crowd-label">Crowd Level</span>
+          <span class="crowd-level-text low" id="venue-crowd-text">Relaxed</span>
+        </div>
+        <div class="crowd-bar-wrap">
+          <div class="crowd-bar low" id="venue-crowd-bar"></div>
+        </div>
+        <div class="crowd-slots" id="venue-crowd-slots">
+          <strong>Oven slots available</strong> — pre-order to skip the queue!
+        </div>
+      </div>
+    </div>
+
+    <!-- Info Row -->
+    <div class="venue-info-row" style="margin-top: 14px;">
+      <div class="venue-card info-card">
+        <div class="info-icon time">🕓</div>
+        <div class="info-text">
+          <div class="label">Open Today</div>
+          <div class="value">4:00 PM – 11:00 PM</div>
+        </div>
+      </div>
+      <div class="venue-card info-card">
+        <div class="info-icon location">📍</div>
+        <div class="info-text">
+          <div class="label">Location</div>
+          <div class="value">10 Number Stop, Bhopal</div>
+        </div>
+      </div>
+      <div class="venue-card info-card">
+        <div class="info-icon parking">🅿️</div>
+        <div class="info-text">
+          <div class="label">Parking</div>
+          <div class="value">Available nearby</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="venue-updated" id="venue-updated">
+      <span class="dot"></span>
+      Live data · Updated just now
+    </div>
+
+    <div class="venue-reserve-wrap">
+      <a href="https://wa.me/918770769691?text=Hi%21%20I%E2%80%99d%20like%20to%20reserve%20a%20table%20at%20The%20Pizza%20Slice.%20Please%20share%20available%20time%20slots%21%20%F0%9F%8D%95"
+        target="_blank" rel="noopener" class="venue-reserve-btn">
+        📋 Craving for a pizza? skip the queue! Reserve Now →
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       UNLIMITED DEAL SECTION
+       ═══════════════════════════════════════════════ -->
+  <section class="unlimited-section" id="unlimited">
+    <div class="section-divider"><span>Unlimited Deals</span></div>
+    <div class="unlimited-grid" id="unlimited-deals">
+      <!-- Rendered by JS -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       PRE-PAYMENT NOTICE
+       ═══════════════════════════════════════════════ -->
+  <div class="prepay-notice" id="prepay">
+    <div class="prepay-card">
+      <span class="prepay-icon">🔒</span>
+      <p class="prepay-text">
+        <strong>Pre-payment is mandatory</strong> to secure your oven slot and minimize wait times.
+        Payment is handled via UPI QR code shared by our team on WhatsApp.
+      </p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       VISUAL MENU
+       ═══════════════════════════════════════════════ -->
+  <section class="menu-section" id="menu">
+    <div class="section-divider"><span>Visual Menu</span></div>
+    <p class="section-subtitle">All items are 100% Vegetarian 🌿 · 5% GST applicable</p>
+
+    <div id="category-toggles" class="category-toggles">
+      <!-- Rendered by JS -->
+    </div>
+
+    <div id="size-toggles" class="size-toggles">
+      <!-- Rendered by JS -->
+    </div>
+
+    <div id="menu-grid" class="menu-grid">
+      <!-- Rendered by JS -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       HOW IT WORKS
+       ═══════════════════════════════════════════════ -->
+  <section class="how-section" id="how-it-works">
+    <div class="section-divider"><span>How It Works</span></div>
+    <div class="how-steps">
+      <div class="how-step">
+        <div class="how-icon">🍕</div>
+        <span class="how-label">Select from<br>our menu</span>
+      </div>
+      <span class="how-arrow">→</span>
+      <div class="how-step">
+        <div class="how-icon">💬</div>
+        <span class="how-label">Order &<br>Pay via WhatsApp</span>
+      </div>
+      <span class="how-arrow">→</span>
+      <div class="how-step">
+        <div class="how-icon">✅</div>
+        <span class="how-label">Takeout<br>when ready!</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       GOOGLE REVIEWS SECTION
+       ═══════════════════════════════════════════════ -->
+  <section class="reviews-section" id="reviews">
+    <div class="section-divider"><span>What Our Customers Say</span></div>
+
+    <div class="reviews-grid">
+      <!-- Review 1 -->
+      <div class="review-card">
+        <div class="review-header">
+          <div class="review-author-initial">S</div>
+          <div class="review-author-info">
+            <span class="review-name">Shruti Sharma</span>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google"
+            class="google-icon">
+        </div>
+        <p class="review-text">"Best pizza in Bhopal! The Farm House pizza has the perfect crust and generous toppings.
+          The unlimited meal is totally worth it, and the staff is super friendly."</p>
+      </div>
+
+      <!-- Review 2 -->
+      <div class="review-card">
+        <div class="review-header">
+          <div class="review-author-initial">R</div>
+          <div class="review-author-info">
+            <span class="review-name">Rahul Verma</span>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google"
+            class="google-icon">
+        </div>
+        <p class="review-text">"Cozy vibe at 10 No. Market. Loved the Double Cheese Margherita. Pre-ordering via
+          WhatsApp saved us from waiting since it gets crowded on weekends. Highly recommend!"</p>
+      </div>
+
+      <!-- Review 3 -->
+      <div class="review-card">
+        <div class="review-header">
+          <div class="review-author-initial">A</div>
+          <div class="review-author-info">
+            <span class="review-name">Anjali Singh</span>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google"
+            class="google-icon">
+        </div>
+        <p class="review-text">"The Peri-Peri pizza is a must-try. Everything is freshly baked in their stone oven and
+          you can taste the difference. Definitely coming back for more."</p>
+      </div>
+    </div>
+
+    <div class="reviews-cta">
+      <a href="https://g.page/r/your-google-link" target="_blank" rel="noopener" class="leave-review-btn">
+        Leave a Review on Google
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       INSTAGRAM GALLERY SECTION
+       ═══════════════════════════════════════════════ -->
+  <section class="gallery-section" id="gallery">
+    <div class="section-divider"><span>Follow Us on Instagram</span></div>
+    <div class="gallery-grid">
+      <!-- We will use placeholder images showing pizza aesthetics -->
+      <a href="https://www.instagram.com/thepizzaslicebhopal" target="_blank" rel="noopener" class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&q=80" alt="Pizza" loading="lazy">
+        <div class="gallery-overlay"><span>📸 View on Instagram</span></div>
+      </a>
+      <a href="https://www.instagram.com/thepizzaslicebhopal" target="_blank" rel="noopener" class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&q=80" alt="Pizza slice"
+          loading="lazy">
+        <div class="gallery-overlay"><span>📸 View on Instagram</span></div>
+      </a>
+      <a href="https://www.instagram.com/thepizzaslicebhopal" target="_blank" rel="noopener" class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&q=80" alt="Pizza baking"
+          loading="lazy">
+        <div class="gallery-overlay"><span>📸 View on Instagram</span></div>
+      </a>
+      <a href="https://www.instagram.com/thepizzaslicebhopal" target="_blank" rel="noopener" class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1590947132387-155cc02f3212?w=400&q=80" alt="Pizza close up"
+          loading="lazy">
+        <div class="gallery-overlay"><span>📸 View on Instagram</span></div>
+      </a>
+    </div>
+    <div class="gallery-cta">
+      <a href="https://www.instagram.com/thepizzaslicebhopal" target="_blank" rel="noopener"
+        class="insta-handle">@thepizzaslicebhopal</a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <!-- Footer Grid -->
+      <div class="footer-grid">
+
+        <!-- Brand Column -->
+        <div class="footer-col footer-brand-col">
+          <div class="footer-logo-wrap">
+            <img src="assets/logo.png" alt="The Pizza Slice" class="footer-logo-img"
+              onerror="this.style.display='none'">
+            <span class="footer-logo-name">The Pizza Slice</span>
+          </div>
+          <p class="footer-tagline">A cozy pizza outlet in Arera Colony — made for your pizza cravings.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/thepizzaslicebhopal?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+              target="_blank" rel="noopener" class="footer-social-link" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links Column -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#menu">Order Takeout</a></li>
+            <li><a href="#venue-status">Visit Us</a></li>
+            <li><a href="#unlimited">Reservations</a></li>
+          </ul>
+        </div>
+
+        <!-- Hours Column -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Hours</h4>
+          <p class="footer-hours-day">Monday – Sunday</p>
+          <p class="footer-hours-time">11:00 AM – 11:00 PM</p>
+        </div>
+
+        <!-- Contact Column -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Contact</h4>
+          <p class="footer-contact-line">
+            <span class="footer-contact-icon">📍</span>
+            10 No. market, E-3/43,<br>Arera Colony, Bhopal
+          </p>
+          <p class="footer-contact-line">
+            <span class="footer-contact-icon">📞</span>
+            <a href="tel:+916262442244">+91 087707 69691</a>
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 THE PIZZA SLICE. All rights reserved.</span>
+        <span class="footer-gst-note">All prices exclusive of 5% GST</span>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════
+       FLOATING ORDER BAR
+       ═══════════════════════════════════════════════ -->
+  <div class="order-bar" id="order-bar">
+    <div class="order-bar-inner">
+      <div class="order-bar-card">
+        <div class="order-info">
+          <span class="order-count" id="order-count">0 items</span>
+          <span class="order-total" id="order-total">₹0</span>
+        </div>
+        <button class="order-confirm-btn" onclick="openConfirmModal()" id="order-confirm">
+          Confirm Order →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       NAME / CONFIRM MODAL
+       ═══════════════════════════════════════════════ -->
+  <div class="modal-overlay" id="confirm-modal" onclick="if(event.target===this)closeModal()">
+    <div class="modal-card">
+      <div class="modal-handle"></div>
+      <h2 class="modal-title">Almost There! 🎉</h2>
+      <p class="modal-sub">Review your order and we'll open WhatsApp to confirm.</p>
+
+      <div class="modal-summary" id="modal-summary">
+        <!-- Filled by JS -->
+      </div>
+
+      <input class="modal-input" id="customer-name" type="text" placeholder="Your name" autocomplete="given-name">
+
+      <button class="modal-submit" onclick="sendToWhatsApp()" id="send-whatsapp">
+        💬 Send Order via WhatsApp
+      </button>
+      <button class="modal-cancel" onclick="closeModal()">Cancel</button>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       SCROLL TO TOP
+       ═══════════════════════════════════════════════ -->
+  <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">↑</button>
+
+  <!-- ═══════════════════════════════════════════════
+       SCRIPTS
+       ═══════════════════════════════════════════════ -->
+  <script src="js/lib/googleSheets.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/live-status.js"></script>
+
+</body>
+
+</html>
